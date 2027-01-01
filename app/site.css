@@ -44,6 +44,8 @@ section{scroll-margin-top:0}
 h1{font-size:clamp(68px,10.4vw,152px);line-height:.92;letter-spacing:-.045em}
 .lead{font-size:clamp(18px,1.500vw,21px);line-height:1.5;max-width:31em;margin-top:30px;color:#e3e8d5}
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:32px}
+.more-link{padding:12px 0;text-underline-offset:5px}
+.when{margin-top:16px;color:var(--soft)}
 .hero .phone{margin-top:16px;align-self:start;box-shadow:0 30px 70px #14190c80}
 .hero-branch{position:absolute;z-index:1;width:max(1180px,100%);left:0;bottom:-15%}
 .hero-branch .leaf path{animation:light 1s calc(.25s + var(--i)*.13s) both ease-out}
@@ -120,7 +122,8 @@ h1{font-size:clamp(68px,10.4vw,152px);line-height:.92;letter-spacing:-.045em}
 .test .wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px 64px;align-items:center;padding-block:clamp(56px,7vw,100px)}
 .big{font-size:clamp(19px,1.700vw,23px);line-height:1.45}
 .test .btn{margin-top:26px}
-.soon{margin-top:16px;font-weight:600;color:var(--olive)}
+.test dl{display:grid;gap:28px}
+.test dt{font-size:29px;line-height:1.12}.test dd{margin-top:8px;font-size:18px}
 
 /* perguntas */
 .faq .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.600fr);gap:36px 64px}
